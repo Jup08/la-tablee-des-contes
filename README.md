@@ -1,0 +1,42 @@
+# La Tablée des Contes
+
+Une application Windows pour jouer à un jeu de rôle **en ligne, entre amis** : le maître du jeu
+(MJ) héberge la partie sur son PC, les joueurs le rejoignent avec un lien d'invitation. Voix,
+dés, cartes, fiches de personnage et combat sont dans l'application.
+
+Ce dépôt ne contient que les **installeurs** et ce guide.
+
+## Installer l'application (joueurs et MJ)
+
+1. Ouvre la page des versions : **[Dernière version](https://github.com/Jup08/la-tablee-des-contes/releases/latest)**.
+2. Télécharge le fichier **`LaTableeDesContes-Setup-….exe`** (rubrique « Assets »).
+3. Lance-le. Windows peut afficher « Windows a protégé votre ordinateur » : l'application
+   n'est pas signée (cela coûte cher pour un projet entre amis). Clique sur
+   **« Informations complémentaires »**, puis **« Exécuter quand même »**.
+4. Choisis où l'installer (ou garde le dossier proposé), puis termine. Un raccourci
+   « La Tablée des Contes » apparaît sur le bureau.
+
+## Rejoindre une partie (joueurs)
+
+1. Lance l'application **une première fois** (cela lui permet d'ouvrir les liens d'invitation).
+2. Écris ton **pseudo** sur l'accueil, et règle ton micro et ton casque (« Micro et casque »).
+3. Clique sur le **lien d'invitation** envoyé par ton MJ (il commence par `tablee://`). S'il ne
+   s'ouvre pas, copie-le, puis dans l'application : **« Rejoindre une partie »** et colle-le.
+4. Vérifie le nom de ton héros, puis **« Rejoindre »**.
+
+Le lien est personnel : il te relie à ton héros. Ne le partage pas.
+
+## Mises à jour
+
+Quand une nouvelle version sort, l'application te la **propose** au démarrage (« Télécharger »,
+puis « Redémarrer et installer »). Rien ne s'installe sans ton accord. Toute la table doit avoir
+**la même version** que le MJ : si l'application te dit « mets-la à jour », accepte la mise à
+jour proposée, ou retélécharge l'installeur ci-dessus.
+
+## Un souci ?
+
+- **« Ton application est trop ancienne »** : installe la dernière version (voir ci-dessus).
+- **Le lien ne fait rien** : lance l'application une fois, puis recolle le lien dans
+  « Rejoindre une partie ».
+- **On ne t'entend pas** : accueil > « Micro et casque », choisis le bon micro ; Windows doit
+  autoriser le micro aux applications de bureau (Paramètres > Confidentialité > Microphone).
