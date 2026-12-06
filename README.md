@@ -16,6 +16,8 @@ Ce dépôt ne contient que les **installeurs** et ce guide.
 4. Choisis où l'installer (ou garde le dossier proposé), puis termine. Un raccourci
    « La Tablée des Contes » apparaît sur le bureau.
 
+Le **[guide du joueur](GUIDE-JOUEUR.md)** explique tout le reste : rejoindre, ta fiche, les dés, le salon vocal, la carte et le combat. Il est aussi dans l'application : bouton **« Aide »** ou touche **F1**.
+
 ## Rejoindre une partie (joueurs)
 
 1. Lance l'application **une première fois** (cela lui permet d'ouvrir les liens d'invitation).

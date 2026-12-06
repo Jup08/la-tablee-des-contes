@@ -1,0 +1,89 @@
+# Guide du joueur
+
+Ton maître du jeu (MJ) héberge la partie sur son PC ; tu le rejoins avec le lien d'invitation qu'il t'envoie. Tout se passe dans l'application : la voix, les dés, les cartes, ta fiche et le combat. Touche **F1** (ou le bouton **« Aide »**) : cette aide s'ouvre à tout moment.
+
+## Premier pas en 5 minutes
+
+1. **Installe** l'application (voir [Installer l'application](#installer-lapplication)) et lance-la une première fois.
+2. Sur l'accueil, écris ton **pseudo** (il s'affiche à côté de ton héros).
+3. Ouvre « Micro et casque » : choisis ton micro et ton casque, puis **« Tester mon micro »** (la barre doit bouger quand tu parles) et **« Son de test »** (tu dois l'entendre).
+4. Clique sur le **lien d'invitation** envoyé par ton MJ (il commence par `tablee://`). Vérifie l'adresse, puis **« Rejoindre »**.
+5. Dans la colonne de droite, **« Rejoindre le salon »** : tu entends la table, et elle t'entend.
+6. Ouvre **Fiches** : clique sur un total de ta fiche (une compétence, une sauvegarde) pour lancer le dé.
+
+Ton MJ prépare peut-être une partie d'essai avec la campagne d'exemple, « Le moulin aux corbeaux » : c'est le bon moment pour tout essayer sans risque.
+
+## Installer l'application
+
+1. Ouvre la page des versions de « La Tablée des Contes » sur GitHub (ton MJ t'en donne l'adresse) : `https://github.com/Jup08/la-tablee-des-contes/releases/latest`.
+2. Télécharge le fichier `LaTableeDesContes-Setup-….exe` (rubrique « Assets »).
+3. Lance-le. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'est pas signée (cela coûte cher pour un projet entre amis). Clique sur « Informations complémentaires », puis « Exécuter quand même ».
+4. Termine l'installation : un raccourci « La Tablée des Contes » apparaît sur le bureau.
+5. Lance l'application **une première fois** : c'est ce qui permet aux liens `tablee://` de l'ouvrir.
+
+## Rejoindre une partie
+
+1. Ton MJ t'envoie un **lien d'invitation**, souvent avant chaque séance. Clique dessus : l'application s'ouvre.
+2. S'il ne s'ouvre pas : copie le lien, puis sur l'accueil **« Rejoindre une partie »**, colle-le et **« Continuer »**.
+3. Vérifie l'adresse et ton pseudo, puis **« Rejoindre »**. N'accepte que si le lien vient bien de ton MJ.
+
+Le lien est **personnel** : il te relie à ton héros. Ne le partage pas. Si la séance n'est pas encore ouverte, l'application t'attend et se connecte toute seule dès que ton MJ l'ouvre.
+
+## Pendant la partie
+
+Les rubriques sont à gauche. Un badge signale ce qui est nouveau.
+
+- **Groupe** : ce que le MJ a révélé à tout le groupe.
+- **Indices**, **PNJ rencontrés**, **Lieux**, **Objets**, **Lore**… : ce que ton héros a appris. Clique sur un élément pour le lire. Sous chaque élément, « Mes notes » : tes notes, visibles par toi et par le MJ.
+- **Mes secrets** : ce que le MJ n'a montré qu'à toi (ou à quelques héros).
+- **Mes souvenirs** : les souvenirs de ton héros ; toi seul et le MJ les lisez.
+- **Référence** : les règles, les états et les sorts de Pathfinder 2e.
+
+Quand le MJ déclenche un événement, il s'affiche en grand chez toi, parfois avec un son ou un effet.
+
+## Ta fiche et les dés
+
+- **Fiches** : toutes les fiches du groupe, la tienne d'abord. Clique sur un total pour le lancer ; ajoute un bonus ou un malus si le MJ te le dit.
+- **Jets** : quand le MJ te demande un jet, il apparaît en haut de l'écran : **« Lancer »**. « Jet libre » : écris une formule (ex. `2d6+3`), puis **« Lancer »**.
+- Les dés roulent en 3D chez toute la table ; c'est le PC du MJ qui les tire.
+- Chaque d20 que tu lances peut rapporter un peu d'XP : ta barre d'XP monte sur ta fiche.
+- Points d'héroïsme : le MJ te les donne ; ils servent à relancer ton dernier test.
+
+## Le salon vocal
+
+Le salon vocal est dans la colonne de droite : **« Rejoindre le salon »**.
+
+- Coupe ou rallume ton micro et ton casque avec leurs boutons ; règle le volume de chacun chez toi.
+- « Micro et casque » : choisis tes appareils, le mode « appuyer pour parler » ou la détection de voix, et la suppression de bruit.
+- Le halo vert montre qui parle. Ta webcam est facultative : sans elle, on voit le portrait de ton héros.
+- Le MJ peut séparer ton héros du groupe ou te chuchoter un secret : l'application te dit en clair ce que tu entends.
+
+## La carte et le combat
+
+- **Carte** : les lieux connus du groupe. Tu peux pointer un endroit, poser un repère, ou poser ton jeton.
+- **Combat** : apparaît quand le MJ lance un combat. Lance ton initiative quand elle t'est demandée.
+- **C'est ton tour** : un bandeau te prévient. Déplace ton jeton sur la carte tactique, attaque depuis ta fiche, puis **« Fin de mon tour »**.
+- Sur la carte tactique : **Déplacer** ton jeton, **Mesurer** une distance, **Portes** pour ouvrir ou fermer une porte.
+- Tu ne vois que ce que voit ton héros : les murs bloquent la vue, le noir cache ce qui n'est pas éclairé. « Ma lumière » : allume ta torche ou ta lanterne.
+
+## Tableau et carnet du groupe
+
+- **Tableau** : le tableau d'hypothèses du groupe. Ajoutez des fiches (une idée, un soupçon, un indice) et reliez-les. Chacun voit les changements des autres ; le MJ peut le lire.
+- **Carnet** : les pages du groupe. **« Nouvelle page »** ; si deux joueurs modifient la même page en même temps, le second est prévenu au lieu d'écraser.
+
+## Son et volumes
+
+La rubrique **Son** règle le volume de chaque catégorie (ambiances, musiques, bruitages) **chez toi seulement**. « Sons prêts » indique que les sons de la campagne sont téléchargés.
+
+## Mises à jour
+
+Quand une nouvelle version sort, l'application te la **propose** au démarrage : **« Télécharger »**, puis **« Redémarrer et installer »**. Rien ne s'installe sans ton accord. Toute la table doit avoir **la même version** que le MJ.
+
+## En cas de pépin
+
+- **« Ton application est trop ancienne »** : accepte la mise à jour proposée, ou réinstalle depuis la page des versions.
+- **Le lien ne fait rien** : lance l'application une fois, puis recolle le lien dans **« Rejoindre une partie »**.
+- **La connexion est coupée** : l'application se reconnecte toute seule. Si ça dure, demande un nouveau lien à ton MJ (l'adresse change souvent d'une séance à l'autre).
+- **On ne t'entend pas** : « Micro et casque », choisis le bon micro et **« Tester mon micro »**. Windows doit autoriser le micro aux applications de bureau (Paramètres Windows > Confidentialité > Microphone).
+- **Tu entends de l'écho** : mets un casque.
+- **Pour partir** : **« Quitter la partie »** (en bas à gauche).
