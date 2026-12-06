@@ -7,7 +7,7 @@ Ton maître du jeu (MJ) héberge la partie sur son PC ; tu le rejoins avec le li
 1. **Installe** l'application (voir [Installer l'application](#installer-lapplication)) et lance-la une première fois.
 2. Sur l'accueil, écris ton **pseudo** (il s'affiche à côté de ton héros).
 3. Ouvre « Micro et casque » : choisis ton micro et ton casque, puis **« Tester mon micro »** (la barre doit bouger quand tu parles) et **« Son de test »** (tu dois l'entendre).
-4. Clique sur le **lien d'invitation** envoyé par ton MJ (il commence par `tablee://`). Vérifie l'adresse, puis **« Rejoindre »**.
+4. Copie le **lien d'invitation** envoyé par ton MJ (il commence par `tablee://`). Sur l'accueil, **« Rejoindre une partie »**, colle-le, **« Continuer »**. Vérifie l'adresse, puis **« Rejoindre »**.
 5. Dans la colonne de droite, **« Rejoindre le salon »** : tu entends la table, et elle t'entend.
 6. Ouvre **Fiches** : clique sur un total de ta fiche (une compétence, une sauvegarde) pour lancer le dé.
 
@@ -15,16 +15,15 @@ Ton MJ prépare peut-être une partie d'essai avec la campagne d'exemple, « Le 
 
 ## Installer l'application
 
-1. Ouvre la page des versions de « La Tablée des Contes » sur GitHub (ton MJ t'en donne l'adresse) : `https://github.com/Jup08/la-tablee-des-contes/releases/latest`.
-2. Télécharge le fichier `LaTableeDesContes-Setup-….exe` (rubrique « Assets »).
-3. Lance-le. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'est pas signée (cela coûte cher pour un projet entre amis). Clique sur « Informations complémentaires », puis « Exécuter quand même ».
-4. Termine l'installation : un raccourci « La Tablée des Contes » apparaît sur le bureau.
-5. Lance l'application **une première fois** : c'est ce qui permet aux liens `tablee://` de l'ouvrir.
+1. Télécharge l'installeur (ton MJ t'envoie ce lien, qui donne toujours la dernière version) : `https://github.com/Jup08/la-tablee-des-contes/releases/latest/download/LaTableeDesContes-Setup.exe`.
+2. Lance le fichier téléchargé, `LaTableeDesContes-Setup.exe`. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'est pas signée (cela coûte cher pour un projet entre amis). Clique sur « Informations complémentaires », puis « Exécuter quand même ».
+3. Termine l'installation : un raccourci « La Tablée des Contes » apparaît sur le bureau.
+4. Lance l'application **une première fois** : c'est ce qui permet aux liens `tablee://` de l'ouvrir.
 
 ## Rejoindre une partie
 
-1. Ton MJ t'envoie un **lien d'invitation**, souvent avant chaque séance. Clique dessus : l'application s'ouvre.
-2. S'il ne s'ouvre pas : copie le lien, puis sur l'accueil **« Rejoindre une partie »**, colle-le et **« Continuer »**.
+1. Ton MJ t'envoie un **lien d'invitation** (il commence par `tablee://`), souvent avant chaque séance.
+2. Copie-le, puis sur l'accueil **« Rejoindre une partie »** : colle-le et **« Continuer »**. Là où le lien est cliquable, un clic ouvre directement l'application (Discord, lui, ne le rend pas cliquable).
 3. Vérifie l'adresse et ton pseudo, puis **« Rejoindre »**. N'accepte que si le lien vient bien de ton MJ.
 
 Le lien est **personnel** : il te relie à ton héros. Ne le partage pas. Si la séance n'est pas encore ouverte, l'application t'attend et se connecte toute seule dès que ton MJ l'ouvre.
