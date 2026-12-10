@@ -26,7 +26,9 @@ Ton MJ prépare peut-être une partie d'essai avec la campagne d'exemple, « Le 
 2. Copie-le, puis sur l'accueil **« Rejoindre une partie »** : colle-le et **« Continuer »**. Là où le lien est cliquable, un clic ouvre directement l'application (Discord, lui, ne le rend pas cliquable).
 3. Vérifie l'adresse et ton pseudo, puis **« Rejoindre »**. N'accepte que si le lien vient bien de ton MJ.
 
-Le lien est **personnel** : il te relie à ton héros. Ne le partage pas. Si la séance n'est pas encore ouverte, l'application t'attend et se connecte toute seule dès que ton MJ l'ouvre.
+Le lien est **personnel** : il te relie à ton héros. Ne le partage pas.
+
+Ton MJ peut aussi envoyer **le lien de la table**, le même pour tout le groupe : en le collant, tu **choisis ton héros** dans la liste de ceux qui sont libres. L'application s'en souvient : la fois suivante, le même lien te ramène directement à ton héros. Si la séance n'est pas encore ouverte, l'application t'attend et se connecte toute seule dès que ton MJ l'ouvre.
 
 ## Pendant la partie
 
@@ -36,9 +38,10 @@ Les rubriques sont à gauche. Un badge signale ce qui est nouveau.
 - **Indices**, **PNJ rencontrés**, **Lieux**, **Objets**, **Lore**… : ce que ton héros a appris. Clique sur un élément pour le lire. Sous chaque élément, « Mes notes » : tes notes, visibles par toi et par le MJ.
 - **Mes secrets** : ce que le MJ n'a montré qu'à toi (ou à quelques héros).
 - **Mes souvenirs** : les souvenirs de ton héros ; toi seul et le MJ les lisez.
-- **Référence** : les règles, les états et les sorts de Pathfinder 2e.
 
 Quand le MJ déclenche un événement, il s'affiche en grand chez toi, parfois avec un son ou un effet.
+
+**Enquête** : le **fil de l'enquête** (les lieux, personnages et moments déjà vécus, dans l'ordre) et vos **indices regroupés par conclusion** ; un clic sur un indice le déplie. **Lore et histoire** : la chronique et le lore, rangés en rubriques (religion, factions, géographie…).
 
 ## Ta fiche et les dés
 
@@ -60,8 +63,9 @@ Le salon vocal est dans la colonne de droite : **« Rejoindre le salon »**.
 ## La carte et le combat
 
 - **Carte** : les lieux connus du groupe. Tu peux pointer un endroit, poser un repère, ou poser ton jeton.
-- **Combat** : apparaît quand le MJ lance un combat. Lance ton initiative quand elle t'est demandée.
-- **C'est ton tour** : un bandeau te prévient. Déplace ton jeton sur la carte tactique, attaque depuis ta fiche, puis **« Fin de mon tour »**.
+- **Combat** : s'ouvre tout seul quand le MJ lance un combat, avec le plan et vos positions. Lance ton initiative quand elle t'est demandée.
+- **Panneau de combat**, en bas à droite sous le salon vocal : tes frappes (attaque et dégâts), tes actions et réactions (leur coût est compté), tes jets rapides (Perception, sauvegardes, compétences), les actions qu'il te reste et **« Fin de mon tour »**.
+- **C'est ton tour** : un bandeau te prévient. Chaque déplacement de ton jeton coûte une action ; sans action restante, il est refusé. Hors de ton tour, tu peux bouger ton jeton, mais le MJ en est prévenu.
 - Sur la carte tactique : **Déplacer** ton jeton, **Mesurer** une distance, **Portes** pour ouvrir ou fermer une porte.
 - Tu ne vois que ce que voit ton héros : les murs bloquent la vue, le noir cache ce qui n'est pas éclairé. « Ma lumière » : allume ta torche ou ta lanterne.
 
