@@ -43,6 +43,8 @@ Quand le MJ déclenche un événement, il s'affiche en grand chez toi, parfois a
 
 **Enquête** : le **fil de l'enquête** (les lieux, personnages et moments déjà vécus, dans l'ordre) et vos **indices regroupés par conclusion** ; un clic sur un indice le déplie. **Lore et histoire** : la chronique et le lore, rangés en rubriques (religion, factions, géographie…).
 
+**Bibliothèque** : les livres que le MJ vous a donnés, rangés par rayon. Clique sur un livre pour l'ouvrir : on tourne les pages avec les flèches ‹ ›, les flèches du clavier ou un clic sur le bord de la page ; « Chapitres… » mène directement à un chapitre. À côté du livre, le **carnet du groupe** : surligne un passage puis clique sur **« Noter »**, il s'ajoute à la page « Notes · titre du livre » avec sa page (sans passage surligné, seule la référence est notée). « Noter dans » choisit une autre page du carnet.
+
 ## Ta fiche et les dés
 
 - **Fiches** : toutes les fiches du groupe, la tienne d'abord. Clique sur un total pour le lancer ; ajoute un bonus ou un malus si le MJ te le dit.
@@ -65,7 +67,11 @@ Le salon vocal est dans la colonne de droite : **« Rejoindre le salon »**.
 - **Carte** : les lieux connus du groupe. Tu peux pointer un endroit, poser un repère, ou poser ton jeton.
 - **Combat** : s'ouvre tout seul quand le MJ lance un combat, avec le plan et vos positions. Lance ton initiative quand elle t'est demandée.
 - **Panneau de combat**, en bas à droite sous le salon vocal : tes frappes (attaque et dégâts), tes actions et réactions (leur coût est compté), tes jets rapides (Perception, sauvegardes, compétences), les actions qu'il te reste et **« Fin de mon tour »**.
-- **C'est ton tour** : un bandeau te prévient. Chaque déplacement de ton jeton coûte une action ; sans action restante, il est refusé. Hors de ton tour, tu peux bouger ton jeton, mais le MJ en est prévenu.
+- **C'est ton tour** : un bandeau te prévient. Hors de ton tour, tu attends : pas de frappe, pas d'action, pas de déplacement (seulement une réaction ou une action gratuite, qui ont leur déclencheur).
+- **Se déplacer** : une action te fait avancer jusqu'à ta Vitesse (7,5 m = 5 cases). Si tu t'arrêtes avant, le reste sert à la suite du même mouvement (« encore 2 cases sans nouvelle action »). Avant le début du combat, tu places ton jeton librement.
+- **Frapper** : choisis ta cible ; le bouton « Frapper » compte tout seul tes frappes du tour (1re, 2e, 3e) et leur malus.
+- **Actions reconnues** : Feinter, Faire diversion, Se cacher, Être furtif, Démoraliser, Croc-en-jambe, Agripper, Désarmer, Pousser, Passer en acrobate, Médecine de combat et les soins écrits dans l'action (« il récupère 1d6 PV ») lancent leur jet contre la défense de la cible et appliquent l'effet (la cible prise au dépourvu après une Feinte réussie, effrayée après Démoraliser, PV rendus…). L'étiquette à côté de l'action dit ce qui sera lancé.
+- **Bonus pour mes prochains jets** : l'effet d'un don, d'une capacité ou d'un jet sur ton prochain jet (+2 à ta prochaine frappe, +1d6 aux dégâts, dégâts doublés, +1 à ton prochain test). **« Préparer un bonus »**, puis **« Proposer au MJ »** : une fois validé (✓), il s'applique tout seul au jet suivant. Une action dont le texte promet « +1d6 préc. » (« Un tir, un mort ») te le propose d'elle-même.
 - Sur la carte tactique : **Déplacer** ton jeton, **Mesurer** une distance, **Portes** pour ouvrir ou fermer une porte.
 - Tu ne vois que ce que voit ton héros : les murs bloquent la vue, le noir cache ce qui n'est pas éclairé. « Ma lumière » : allume ta torche ou ta lanterne.
 
