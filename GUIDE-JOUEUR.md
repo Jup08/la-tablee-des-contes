@@ -41,7 +41,7 @@ Les rubriques sont à gauche. Un badge signale ce qui est nouveau.
 
 Quand le MJ déclenche un événement, il s'affiche en grand chez toi, parfois avec un son ou un effet.
 
-**Enquête** : le **fil de l'enquête** (les lieux, personnages et moments déjà vécus, dans l'ordre) et vos **indices regroupés par conclusion** ; un clic sur un indice le déplie. **Lore et histoire** : la chronique et le lore, rangés en rubriques (religion, factions, géographie…).
+**Enquête** : une page par **chapitre** déjà commencé, rangée par acte. Sur chaque page, le **fil** des moments vécus dans ce chapitre, puis **« Trouvé dans ce chapitre »** : les pièces et indices, les personnages et les lieux que le MJ vous a révélés. Un clic sur l'un d'eux affiche son contenu à droite. « Hors chapitre » réunit ce qui vous a été révélé en dehors des scènes. Les conclusions, c'est à vous de les tirer, dans le carnet du groupe. **Lore et histoire** : la chronique et le lore, rangés en rubriques (religion, factions, géographie…).
 
 **Bibliothèque** : les livres que le MJ vous a donnés, rangés par rayon. Clique sur un livre pour l'ouvrir : on tourne les pages avec les flèches ‹ ›, les flèches du clavier ou un clic sur le bord de la page ; « Chapitres… » mène directement à un chapitre. À côté du livre, le **carnet du groupe** : surligne un passage puis clique sur **« Noter »**, il s'ajoute à la page « Notes · titre du livre » avec sa page (sans passage surligné, seule la référence est notée). « Noter dans » choisit une autre page du carnet.
 
